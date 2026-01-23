@@ -7,8 +7,18 @@ Randomly selects 100 letters from 'a' to 'z' using random.choice()
 
 def main():
     """Main function for Question 1"""
-    # TODO: Implement solution
-    pass
+    import random
+    import string
+    
+    # Randomly select 100 letters from 'a' to 'z'
+    letters = [random.choice(string.ascii_lowercase) for _ in range(100)]
+    
+    print("Randomly selected 100 letters:")
+    print(''.join(letters))
+    print("\nList representation:")
+    print(letters)
+    
+    return letters
 
 if __name__ == "__main__":
     main()
