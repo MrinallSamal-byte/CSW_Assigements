@@ -9,9 +9,9 @@ def decrypt(text):
     decrypted = list(text)
     for i in range(0, len(decrypted) - 1, 2):
         decrypted[i], decrypted[i + 1] = decrypted[i + 1], decrypted[i]
-    return decrypted[::-1][:len(decrypted)]
+    return ''.join(decrypted[::-1])
 
 text = input("Enter a string: ")
 encrypted_text = encrypt(text)
 decrypted_text = decrypt(encrypted_text)
-print(f"Encrypted: {encrypted_text}, Decrypted: {''.join(decrypted_text)}")
+print(f"Encrypted: {encrypted_text}, Decrypted: {decrypted_text}")
