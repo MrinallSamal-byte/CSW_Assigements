@@ -7,8 +7,26 @@ Write a Python program to create a text file named students.txt and store the na
 
 def main():
     """Main function for Question 1"""
-    # TODO: Implement solution
-    pass
+    print("Create and Read Text File")
+    print("="*60)
+    
+    # List of student names
+    students = ["Alice", "Bob", "Charlie", "David", "Eva"]
+    
+    filename = "students.txt"
+    
+    # Write students to file using 'with' statement
+    with open(filename, 'w') as file:
+        for student in students:
+            file.write(student + '\n')
+    
+    print(f"File '{filename}' created successfully.\n")
+    
+    # Read and display file contents
+    print(f"Contents of the file:")
+    with open(filename, 'r') as file:
+        contents = file.read()
+        print(contents)
 
 if __name__ == "__main__":
     main()

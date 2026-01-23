@@ -5,10 +5,84 @@ Assignment 5 - Question 6
 
 # Solution for Question 6
 
+import os
+from datetime import datetime
+
+def create_diary_entry():
+    """Part (a): Create diary entry with existence check"""
+    print("Part (a): Create Diary Entry")
+    print("="*60)
+    
+    filename = "diary.txt"
+    
+    # Check if file already exists
+    if os.path.exists(filename):
+        print(f"The file '{filename}' already exists!")
+        print("Cannot overwrite existing diary entries.")
+        return
+    
+    # Get user input
+    note = input("Enter your diary note: ")
+    
+    # Write to file with current date
+    with open(filename, 'w') as file:
+        current_date = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        file.write(f"Date: {current_date}\n")
+        file.write(f"{note}\n")
+    
+    print(f"\nDiary entry saved successfully to '{filename}'!")
+
+def read_diary():
+    """Part (b): Read diary entry with error handling"""
+    print("\nPart (b): Read Diary Entry")
+    print("="*60)
+    
+    filename = "diary.txt"
+    
+    try:
+        with open(filename, 'r') as file:
+            print(f"\nContents of '{filename}':")
+            print("="*60)
+            content = file.read()
+            print(content)
+    
+    except FileNotFoundError:
+        print(f"File not found. Please check the name.")
+        print(f"The file '{filename}' does not exist.")
+    
+    except Exception as e:
+        print(f"An error occurred: {e}")
+
 def main():
     """Main function for Question 6"""
-    # TODO: Implement solution
-    pass
+    print("Diary Management System")
+    print("="*60)
+    
+    while True:
+        print("\nOptions:")
+        print("1. Create diary entry")
+        print("2. Read diary")
+        print("3. Delete diary (for testing)")
+        print("4. Exit")
+        
+        choice = input("\nEnter your choice (1-4): ")
+        
+        if choice == '1':
+            create_diary_entry()
+        elif choice == '2':
+            read_diary()
+        elif choice == '3':
+            # Delete diary for testing purposes
+            if os.path.exists("diary.txt"):
+                os.remove("diary.txt")
+                print("Diary deleted successfully!")
+            else:
+                print("No diary file to delete.")
+        elif choice == '4':
+            print("Exiting...")
+            break
+        else:
+            print("Invalid choice. Please try again.")
 
 if __name__ == "__main__":
     main()
