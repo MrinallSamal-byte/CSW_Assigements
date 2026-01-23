@@ -76,12 +76,3 @@ if __name__ == "__main__":
     print("\n" + "="*70)
     print("Conclusion: NumPy is significantly faster for array operations!")
 
-# Solution for Question 9
-
-def main():
-    """Main function for Question 9"""
-    # TODO: Implement solution
-    pass
-
-if __name__ == "__main__":
-    main()

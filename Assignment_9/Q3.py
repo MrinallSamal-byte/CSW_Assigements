@@ -48,12 +48,3 @@ def plot_trig_functions():
 if __name__ == "__main__":
     plot_trig_functions()
 
-# Solution for Question 3
-
-def main():
-    """Main function for Question 3"""
-    # TODO: Implement solution
-    pass
-
-if __name__ == "__main__":
-    main()

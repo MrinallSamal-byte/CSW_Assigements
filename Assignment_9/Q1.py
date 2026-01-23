@@ -32,12 +32,3 @@ if __name__ == "__main__":
     print(f"Step size: {values[1] - values[0]:.4f}")
     print(f"\nAll values:\n{values}")
 
-# Solution for Question 1
-
-def main():
-    """Main function for Question 1"""
-    # TODO: Implement solution
-    pass
-
-if __name__ == "__main__":
-    main()

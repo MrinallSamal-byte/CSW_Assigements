@@ -39,12 +39,3 @@ def plot_polynomials():
 if __name__ == "__main__":
     plot_polynomials()
 
-# Solution for Question 2
-
-def main():
-    """Main function for Question 2"""
-    # TODO: Implement solution
-    pass
-
-if __name__ == "__main__":
-    main()
