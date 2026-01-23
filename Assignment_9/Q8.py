@@ -75,12 +75,3 @@ def plot_normalized_vectors():
 if __name__ == "__main__":
     plot_normalized_vectors()
 
-# Solution for Question 8
-
-def main():
-    """Main function for Question 8"""
-    # TODO: Implement solution
-    pass
-
-if __name__ == "__main__":
-    main()

@@ -58,12 +58,3 @@ def plot_with_legend():
 if __name__ == "__main__":
     plot_with_legend()
 
-# Solution for Question 5
-
-def main():
-    """Main function for Question 5"""
-    # TODO: Implement solution
-    pass
-
-if __name__ == "__main__":
-    main()

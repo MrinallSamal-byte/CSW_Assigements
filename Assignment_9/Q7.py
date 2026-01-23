@@ -67,12 +67,3 @@ def draw_complex_figure():
 if __name__ == "__main__":
     draw_complex_figure()
 
-# Solution for Question 7
-
-def main():
-    """Main function for Question 7"""
-    # TODO: Implement solution
-    pass
-
-if __name__ == "__main__":
-    main()
