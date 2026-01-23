@@ -49,12 +49,3 @@ if __name__ == "__main__":
     print(f"Mean: {stats['col_mean']}")
     print(f"Standard Deviation: {stats['col_std']}")
 
-# Solution for Question 1
-
-def main():
-    """Main function for Question 1"""
-    # TODO: Implement solution
-    pass
-
-if __name__ == "__main__":
-    main()
