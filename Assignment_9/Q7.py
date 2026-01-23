@@ -1,19 +1,9 @@
 import matplotlib.pyplot as plt
 import numpy as np
-
-x = np.linspace(0, 2*np.pi, 100)
-y1 = np.sin(x)
-y2 = np.cos(x)
-
-fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12, 5))
-
-ax1.plot(x, y1)
-ax1.set_title('Sine Function')
-ax1.grid(True)
-
-ax2.plot(x, y2, 'r')
-ax2.set_title('Cosine Function')
-ax2.grid(True)
-
-plt.tight_layout()
+y = np.array([1,0,-1,-1,0,1,1])
+x1 = np.array([2,2.5,3,2,2.5,3,2])
+x2 = -x1
+plt.plot(x1,y,color='green')
+plt.plot(x2,y,color='red')
+plt.grid()
 plt.show()
