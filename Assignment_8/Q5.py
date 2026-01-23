@@ -55,12 +55,3 @@ if __name__ == "__main__":
     print("\nNormalized along Axis 2 (columns):")
     print(results['normalized_axis2'])
 
-# Solution for Question 5
-
-def main():
-    """Main function for Question 5"""
-    # TODO: Implement solution
-    pass
-
-if __name__ == "__main__":
-    main()

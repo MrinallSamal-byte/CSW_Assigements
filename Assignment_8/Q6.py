@@ -66,12 +66,3 @@ if __name__ == "__main__":
     print(f"Within 3 std dev: {distribution_dict['within_3_std']} values ({distribution_dict['percentage_3_std']:.2f}%)")
     print("\nNote: For normal distribution, expected percentages are ~68%, ~95%, and ~99.7%")
 
-# Solution for Question 6
-
-def main():
-    """Main function for Question 6"""
-    # TODO: Implement solution
-    pass
-
-if __name__ == "__main__":
-    main()

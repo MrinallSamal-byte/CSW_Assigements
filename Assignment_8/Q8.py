@@ -69,12 +69,3 @@ if __name__ == "__main__":
     print(f"Overall Mean: {analysis['overall_mean']:.2f}")
     print(f"Overall Std Dev: {analysis['overall_std']:.2f}")
 
-# Solution for Question 8
-
-def main():
-    """Main function for Question 8"""
-    # TODO: Implement solution
-    pass
-
-if __name__ == "__main__":
-    main()
