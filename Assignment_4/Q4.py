@@ -1,1 +1,6 @@
-# Placeholder for Assignment 4, Question 4
+import re
+
+text = "1 set of 23 owls, 999 doves."
+m = re.search(r'\d{2,}', text)
+if m:
+    print(f'"{m.group()}" found at {m.span()}')
