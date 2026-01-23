@@ -39,12 +39,3 @@ if __name__ == "__main__":
     print(f"\nMean Dominant: {result['mean']}")
     print(f"Std Dev Dominant: {result['std']}")
 
-# Solution for Question 4
-
-def main():
-    """Main function for Question 4"""
-    # TODO: Implement solution
-    pass
-
-if __name__ == "__main__":
-    main()

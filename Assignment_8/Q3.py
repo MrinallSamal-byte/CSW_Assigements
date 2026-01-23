@@ -54,12 +54,3 @@ if __name__ == "__main__":
     print(f"Column-wise Std Dev Average: {result['col_std_avg']:.2f}")
     print(f"Std Dev Dominant: {result['std_dominant']}")
 
-# Solution for Question 3
-
-def main():
-    """Main function for Question 3"""
-    # TODO: Implement solution
-    pass
-
-if __name__ == "__main__":
-    main()
