@@ -5,10 +5,46 @@ Write a Python program using a Student class that stores a student’s name and 
 
 # Solution for Question 1
 
+class Student:
+    """Class to represent a student with name and roll number"""
+    
+    def __init__(self, name, roll_number):
+        """Initialize student with name and roll number"""
+        self.name = name
+        self.roll_number = roll_number
+    
+    def display(self):
+        """Display student details"""
+        print(f"Name: {self.name}, Roll Number: {self.roll_number}")
+
+
 def main():
     """Main function for Question 1"""
-    # TODO: Implement solution
-    pass
+    students = []
+    
+    # Get number of students from user
+    try:
+        num_students = int(input("Enter the number of students: "))
+        
+        # Take details for each student
+        for i in range(num_students):
+            print(f"\nEnter details for Student {i + 1}:")
+            name = input("Enter name: ")
+            roll_number = input("Enter roll number: ")
+            
+            # Create Student object and add to list
+            student = Student(name, roll_number)
+            students.append(student)
+        
+        # Display details of all students
+        print("\n" + "="*50)
+        print("Details of all students:")
+        print("="*50)
+        for student in students:
+            student.display()
+            
+    except ValueError:
+        print("Invalid input! Please enter a valid number.")
 
 if __name__ == "__main__":
     main()

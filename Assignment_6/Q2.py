@@ -5,10 +5,30 @@ Create a class called Animal with an __init__ method. The constructor should tak
 
 # Solution for Question 2
 
+class Animal:
+    """Class to represent an animal with name and species"""
+    
+    def __init__(self, name, species):
+        """Initialize animal with name and species"""
+        self.name = name
+        self.species = species
+    
+    def __str__(self):
+        """Return string representation in format 'Name(Species)'"""
+        return f"{self.name}({self.species})"
+
+
 def main():
     """Main function for Question 2"""
-    # TODO: Implement solution
-    pass
+    # Create Animal objects
+    animal1 = Animal("Lucy", "Cat")
+    animal2 = Animal("Max", "Dog")
+    animal3 = Animal("Buddy", "Parrot")
+    
+    # Print animal objects
+    print("Animal 1:", animal1)
+    print("Animal 2:", animal2)
+    print("Animal 3:", animal3)
 
 if __name__ == "__main__":
     main()
