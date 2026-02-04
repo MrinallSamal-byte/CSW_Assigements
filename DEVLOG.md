@@ -14,3 +14,4 @@
 - 2026-03-18: Scanned the README for stale links and flagged anything worth revisiting.
 - 2026-06-17: Small planning note: split the next batch of work into two short sessions.
 - 2026-12-31: flagged one section of the docs that could use examples.
+- 2026-02-04: Read through the older notes and merged the duplicates.
