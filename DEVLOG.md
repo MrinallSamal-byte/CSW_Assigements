@@ -7,3 +7,4 @@
 - 2026-02-03: Read through the latest notes and trimmed anything already handled.
 - 2026-02-04: Light docs review: the wording in the intro could be tightened a little.
 - 2026-02-06: Followed up on a small question from earlier and noted the answer.
+- 2026-02-09: Reviewed the file names and confirmed they still describe their contents well.
