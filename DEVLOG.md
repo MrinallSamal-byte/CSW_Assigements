@@ -10,3 +10,4 @@
 - 2026-02-09: Reviewed the file names and confirmed they still describe their contents well.
 - 2026-02-11: Left a reminder to expand the examples section when there is a quiet moment.
 - 2026-02-18: Kept the notes tight today; nothing major to report.
+- 2026-03-07: Spent a few minutes outlining a clearer quick-start example.
