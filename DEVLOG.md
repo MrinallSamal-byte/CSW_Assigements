@@ -12,3 +12,4 @@
 - 2026-02-18: Kept the notes tight today; nothing major to report.
 - 2026-03-07: Spent a few minutes outlining a clearer quick-start example.
 - 2026-03-18: Scanned the README for stale links and flagged anything worth revisiting.
+- 2026-06-17: Small planning note: split the next batch of work into two short sessions.
