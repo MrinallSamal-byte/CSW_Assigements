@@ -18,3 +18,4 @@
 - 2026-02-06: Noted that the examples could use one more short walkthrough.
 - 2026-02-24: Confirmed the project still runs fine in the current environment.
 - 2026-03-25: Small pause to sketch the next tweak on paper; details saved for later.
+- 2026-06-30: Checked for leftover placeholders in the notes and flagged two for later.
