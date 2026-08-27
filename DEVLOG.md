@@ -19,3 +19,4 @@
 - 2026-02-24: Confirmed the project still runs fine in the current environment.
 - 2026-03-25: Small pause to sketch the next tweak on paper; details saved for later.
 - 2026-06-30: Checked for leftover placeholders in the notes and flagged two for later.
+- 2026-08-27: Small progress note: narrowed the next change down to a single file.
