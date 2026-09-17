@@ -20,3 +20,4 @@
 - 2026-03-25: Small pause to sketch the next tweak on paper; details saved for later.
 - 2026-06-30: Checked for leftover placeholders in the notes and flagged two for later.
 - 2026-08-27: Small progress note: narrowed the next change down to a single file.
+- 2026-09-17: Re-checked a detail in the docs and confirmed it is correct.
